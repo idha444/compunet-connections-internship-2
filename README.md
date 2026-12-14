@@ -1,6 +1,6 @@
 # Compunet Connections Internship – II
 
-This repository contains the tasks, projects, and practical implementations completed during **Part 2 of my internship at Compunet Connections**.
+This repository contains the tasks, projects, and practical implementations completed after **Task 10**.
 
 The focus of this phase is on backend development using **FastAPI, MongoDB, and MySQL**, along with database integration and relationship management.
 
