@@ -1,4 +1,4 @@
-# Compunet Connections Internship – Part 2
+# Compunet Connections Internship – II
 
 This repository contains the tasks, projects, and practical implementations completed during **Part 2 of my internship at Compunet Connections**.
 
