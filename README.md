@@ -26,7 +26,7 @@ The focus of this phase is on backend development using **FastAPI, MongoDB, and 
 | Task 13 | FastAPI with MongoDB – Three-collection relationships | Upcoming |
 | Task 14 | FastAPI with MySQL – Three-table relationships | Upcoming |
 
-## Task 11 – FastAPI with MongoDB
+## Task 11 and 12 – FastAPI with MongoDB
 
 **Objective:** Learn the basics of MongoDB and integrate MongoDB with a FastAPI application.
 
