@@ -34,7 +34,7 @@ The focus of this phase is on backend development using **FastAPI, MongoDB, and 
 - Connected FastAPI to MongoDB Atlas using PyMongo.
 - Created the `internship_db` database.
 - Created and accessed the `students` collection.
-- Implemented Create, Read, Update, and Delete operations.
+- Implemented Create, Read, Update, and Delete (CRUD) operations.
 - Used Pydantic models for request validation.
 - Tested API endpoints using Swagger UI.
 
